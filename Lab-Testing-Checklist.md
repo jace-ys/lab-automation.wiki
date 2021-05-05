@@ -37,6 +37,6 @@ This checklist is a quick summary of all the preparation needed to test the OD n
 
 ## Tecan Spark
 
-- [ ] Create a suitable OD measurement protocol for the workflow
+- [ ] Create a suitable OD measurement protocol for the workflow (absorbance wavelength, duration, etc.)
 - [ ] Generate a template protocol to be used in the workflow
 - [ ] Place the plate into the Tecan Spark for the OD measurement steps
