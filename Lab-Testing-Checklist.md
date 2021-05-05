@@ -2,7 +2,7 @@
 
 This checklist is a quick summary of all the preparation needed to test the OD normalisation workflow in the lab using the lab automation system.
 
-## Misc
+## Outline
 - [ ] Select 1-2 samples for performing the OD normalisation workflow with
 - [ ] Use 8 wells of a 96-well plate to illustrate the OD normalisation workflow
 - [ ] Manually perform an OD normalisation to establish a benchmark
@@ -31,7 +31,12 @@ This checklist is a quick summary of all the preparation needed to test the OD n
   - reservoir (water)
   - pipette
 - [ ] Upload a generated dilution protocol through the Opentrons app for the OD normalisation workflow
-- [ ] Test the generated dilution protocol for the OD normalisation workflow
+- [ ] Place the plate onto the OT-2 deck for the dilution step
+- [ ] Run the dilution protocol and verify the workflow works as expected
 - [ ] Verify what happens if the dilution volume exceeds the well volume
 
 ## Tecan Spark
+
+- [ ] Create a suitable OD measurement protocol for the workflow
+- [ ] Generate a template protocol to be used in the workflow
+- [ ] Place the plate into the Tecan Spark for the OD measurement steps
