@@ -3,8 +3,16 @@
 This checklist is a quick summary of all the preparation needed to test the OD normalisation workflow in the lab using the lab automation system.
 
 ## Misc
-- [ ] Select the samples for performing the OD normalisation workflow with
+- [ ] Select 1-2 samples for performing the OD normalisation workflow with
+- [ ] Use 8 wells of a 96-well plate to illustrate the OD normalisation workflow
+- [ ] Manually perform an OD normalisation to establish a benchmark
+- [ ] Perform 3-5 trials of OD normalisation workflow using the lab automation system
 - [ ] Validate accuracy and reproducibility of the OD normalisation workflow
+
+## Deployment
+- [ ] Publicly expose `db.redis` and `pubsub.redis` over the internet
+- [ ] Run `service.control-tower`, `service.data-gateway` and `service.ot-builder` locally
+- [ ] Compile and run `service.tecan-spark-relay` on the machine connected to the Tecan Spark
 
 ## Opentrons OT-2
 
@@ -18,9 +26,12 @@ This checklist is a quick summary of all the preparation needed to test the OD n
   - `p300_multi`
   - `p300_multi_gen2`
 - [ ] Set up the deck instruments for the OD normalisation workflow
-- [ ] Upload a generated dilution protocol to the Opentrons app for the OD normalisation workflow
+  - tiprack
+  - plate
+  - reservoir (water)
+  - pipette
+- [ ] Upload a generated dilution protocol through the Opentrons app for the OD normalisation workflow
 - [ ] Test the generated dilution protocol for the OD normalisation workflow
+- [ ] Verify what happens if the dilution volume exceeds the well volume
 
 ## Tecan Spark
-
-## ChiBio
