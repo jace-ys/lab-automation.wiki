@@ -14,6 +14,10 @@ This checklist is a quick summary of all the preparation needed to test the OD n
 - [ ] Run `service.control-tower`, `service.data-gateway` and `service.ot-builder` locally
 - [ ] Compile and run `service.tecan-spark-relay` on the machine connected to the Tecan Spark
 
+## Riffyn
+
+- [ ] Formula for OD normalisation calculation
+
 ## Opentrons OT-2
 
 - [ ] Check the inventory of deck instruments and update `service.ot-builder` to reflect them
