@@ -44,3 +44,9 @@ This checklist is a quick summary of all the preparation needed to test the OD n
 - [ ] Create a suitable OD measurement protocol for the workflow (absorbance wavelength, duration, etc.)
 - [ ] Generate a template protocol to be used in the workflow
 - [ ] Place the plate into the Tecan Spark for the OD measurement steps
+
+## Misc
+
+- [ ] Pictures and videos of automated OD normalisation workflow
+- [ ] Pictures of equipment in the lab (Opentrons OT-2, Tecan Spark, ChiBio)
+- [ ] Pictures of software running
